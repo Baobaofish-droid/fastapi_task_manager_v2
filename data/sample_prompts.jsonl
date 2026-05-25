@@ -1,0 +1,3 @@
+{"prompt_index":1,"prompt":"帮我看下 src/rolloutops/model_schedule.py 里第 5 次 rollout 的模型轮换是不是和配置一致，并补充测试覆盖 7 条 prompt。","category":"Bug 修复 / 调试"}
+{"prompt_index":2,"prompt":"rolloutops audit-prompt 对问答类任务判得太严了，帮我调整 src/rolloutops/prompt_audit.py，让引用 README.md 或 config/default.yml 的分析问题能通过。","category":"功能迭代"}
+{"prompt_index":3,"prompt":"解释一下 service.py 里的 /audit/score 接口和 scoring_audit.py 的判断职责分别是什么，为什么它不能判断真实执行结果。","category":"代码理解与分析"}

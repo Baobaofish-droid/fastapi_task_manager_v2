@@ -1,0 +1,25 @@
+models:
+  fixed:
+    - GPT5.4
+    - Gemini 3.1 pro
+    - DeepSeek-v4
+    - Doubao-Seed-2.0-Code
+  fifth_rotation:
+    - MinMax-M2.7
+    - GLM-5.1
+    - Qwen3.6-Plus
+
+audit:
+  min_prompt_score: 70
+  dind_terms:
+    - docker compose
+    - docker build
+    - docker run
+  repo_anchors:
+    - src/
+    - tests/
+    - config/
+    - Dockerfile
+    - pyproject.toml
+    - requirements.txt
+    - README.md
